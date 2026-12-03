@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "slug": "made-up-lab",
+  "folder": "made-up-lab-a1b2c3",
+  "organisation": "Made-up Institute of Meal Timing",
+  "prepared_on": "2026-11-16",
+  "window_days": 90,
+  "weak": false,
+  "papers": [
+    {
+      "pmid": "41000001",
+      "title": "Evening walks and meal order in a made-up trial",
+      "journal": "Invented Nutrition Reports",
+      "entry_date": "2026-11-10",
+      "link": "cites",
+      "rank": null,
+      "seed_pmid": "31000001"
+    },
+    {
+      "pmid": "41000005",
+      "title": "A paper citing one seed only",
+      "journal": "Invented Nutrition Reports",
+      "entry_date": "2026-11-02",
+      "link": "cites",
+      "rank": null,
+      "seed_pmid": "31000004"
+    },
+    {
+      "pmid": "41000002",
+      "title": "Vegetables before rice: a pretend study",
+      "journal": "Made-up Journal of Metabolism",
+      "entry_date": "2026-10-30",
+      "link": "similar",
+      "rank": 1,
+      "seed_pmid": "31000002"
+    },
+    {
+      "pmid": "41000003",
+      "title": "Fibre at breakfast & the day's glucose",
+      "journal": "Imaginary Diabetes Letters",
+      "entry_date": "2026-10-21",
+      "link": "cites",
+      "rank": null,
+      "seed_pmid": "31000003"
+    },
+    {
+      "pmid": "41000010",
+      "title": "Glucose curves after late meals",
+      "journal": "Revista de Nutrição Inventada",
+      "entry_date": "2026-10-05",
+      "link": "similar",
+      "rank": 1,
+      "seed_pmid": "31000001"
+    },
+    {
+      "pmid": "41000004",
+      "title": "Post-meal walks and HbA1c in older adults",
+      "journal": "Made-up Journal of Metabolism",
+      "entry_date": "2026-09-02",
+      "link": "similar",
+      "rank": 5,
+      "seed_pmid": "31000001"
+    },
+    {
+      "pmid": "41000009",
+      "title": "A record that names no journal",
+      "journal": null,
+      "entry_date": "2026-08-20",
+      "link": "similar",
+      "rank": 3,
+      "seed_pmid": "31000003"
+    }
+  ]
+}

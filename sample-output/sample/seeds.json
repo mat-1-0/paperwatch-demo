@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "pmid": "31000001",
+      "title": "Walking after dinner and next-morning glucose",
+      "journal": "Made-up Journal of Metabolism",
+      "year": 2022,
+      "position": "first"
+    },
+    {
+      "pmid": "31000002",
+      "title": "Meal order and the insulin curve",
+      "journal": "Invented Nutrition Reports",
+      "year": 2023,
+      "position": "last"
+    },
+    {
+      "pmid": "31000003",
+      "title": "Fibre timing in type 2 diabetes",
+      "journal": "Imaginary Diabetes Letters",
+      "year": 2021,
+      "position": "last"
+    },
+    {
+      "pmid": "31000004",
+      "title": "Sleep and next-day glycaemia",
+      "journal": "Made-up Journal of Metabolism",
+      "year": 2024,
+      "position": "first"
+    }
+  ]
+}
